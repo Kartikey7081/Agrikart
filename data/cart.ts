@@ -1,0 +1,63 @@
+import { CartItem } from "@/types/cart";
+
+export const cartItems: CartItem[] = [
+  {
+    id: 1,
+    slug: "premium-hybrid-rice-seeds",
+    name: "Premium Hybrid Rice Seeds",
+    category: "Hybrid Rice Seeds",
+    image: "/images/products/rice-seeds.png",
+    packSize: "10 g",
+    price: 699,
+    originalPrice: 899,
+    quantity: 2,
+    stock: 25,
+    rating: 4.8,
+    reviews: 125,
+  },
+
+  {
+    id: 2,
+    slug: "organic-wheat-seeds",
+    name: "Organic Wheat Seeds",
+    category: "Certified Wheat Seeds",
+    image: "/images/products/wheat-seeds.png",
+    packSize: "25 g",
+    price: 549,
+    originalPrice: 699,
+    quantity: 1,
+    stock: 18,
+    rating: 4.7,
+    reviews: 92,
+  },
+
+  {
+    id: 3,
+    slug: "premium-fertilizer",
+    name: "Premium NPK Fertilizer",
+    category: "Plant Nutrition",
+    image: "/images/products/fertilizer.png",
+    packSize: "5 kg",
+    price: 899,
+    originalPrice: 1050,
+    quantity: 1,
+    stock: 40,
+    rating: 4.9,
+    reviews: 78,
+  },
+
+  {
+    id: 4,
+    slug: "crop-protection-pesticide",
+    name: "Crop Protection Pesticide",
+    category: "Insect Control",
+    image: "/images/products/pesticide.png",
+    packSize: "500 ml",
+    price: 620,
+    originalPrice: 750,
+    quantity: 1,
+    stock: 30,
+    rating: 4.6,
+    reviews: 58,
+  },
+];
