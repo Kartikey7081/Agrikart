@@ -1,6 +1,6 @@
 "use client";
 
-import type { Address } from "./addressData";
+import type { Address } from "@/types/address";
 import AddressItem from "./AddressItem";
 import { useMemo } from "react";
 

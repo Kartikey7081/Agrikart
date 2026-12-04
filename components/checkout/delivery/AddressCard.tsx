@@ -1,8 +1,7 @@
 "use client";
 
 import { MapPin, Pencil } from "lucide-react";
-import type { Address } from "./addressData";
-
+import type { Address } from "@/types/address";
 interface Props {
   address: Address;
   onEdit: () => void;

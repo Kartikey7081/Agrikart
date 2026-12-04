@@ -3,8 +3,7 @@
 import {  useState } from "react";
 import { ArrowLeft, Plus, X } from "lucide-react";
 
-import type { Address } from "@/data/addressData";
-
+import type { Address } from "@/types/address";
 import AddressSearch from "./AddressSearch";
 import AddressList from "./AddressList";
 import AddAddressForm, {

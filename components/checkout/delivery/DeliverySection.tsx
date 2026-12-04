@@ -10,8 +10,8 @@ import EmptyAddress from "./EmptyAddress";
 import WarningCard from "./WarningCard";
 import InstructionCard from "./InstructionCard";
 import EditAddressModal from "./EditAddressModal";
-import { addresses,type Address } from "@/data/addressData";
-
+import { addresses } from "@/data/addressData";
+import type { Address } from "@/types/address";
 export default function DeliverySection() {
   // Replace with your auth state later
   const isLoggedIn = true;

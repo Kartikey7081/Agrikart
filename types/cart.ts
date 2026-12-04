@@ -9,7 +9,7 @@ export interface CartItem {
 
   image: string;
 
-  packSize: number;
+  packSize: string;
 
   price: number;
 

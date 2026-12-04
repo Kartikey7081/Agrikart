@@ -8,7 +8,7 @@ import {
   Circle,
 } from "lucide-react";
 
-import type { Address } from "./addressData";
+import type { Address } from "@/types/address";
 import AddressActions from "./AddressActions";
 
 interface Props {

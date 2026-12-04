@@ -7,8 +7,17 @@ import CouponStats from "./CouponStats";
 import CouponFilters from "./CouponFilters";
 import CouponCard from "./CouponCard";
 import EmptyCoupons from "./EmptyCoupons";
-
-const coupons = [
+type Coupon = {
+  id: number;
+  code: string;
+  title: string;
+  description: string;
+  status: "available" | "used" | "expired";
+  expiry: string;
+  minimumOrder: number;
+  maximumDiscount: number;
+};
+const coupons: Coupon[] = [
   {
     id: 1,
     code: "SAVE200",
@@ -30,7 +39,6 @@ const coupons = [
     maximumDiscount: 500,
   },
 ];
-
 export default function CouponsPage() {
   const hasCoupons = coupons.length > 0;
 
