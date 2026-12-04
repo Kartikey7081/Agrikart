@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌱 AgriKart – Agricultural Products Platform
 
-## Getting Started
+AgriKart is a modern web application built with Next.js, designed around the agricultural products domain. It provides a web experience for exploring agricultural product categories through a responsive and user-friendly interface.
 
-First, run the development server:
+## ✨ Overview
+
+AgriKart aims to make agricultural product discovery easier through a clean interface, organized product categories, and a modern frontend architecture.
+
+The project is built using modern React and Next.js technologies, with a focus on reusable components, maintainable code, and responsive design.
+
+## 🚀 Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | React framework |
+| React 19 | UI development |
+| TypeScript | Type safety |
+| Tailwind CSS 4 | Styling |
+| Zustand | State management |
+| Swiper | Sliders and carousels |
+| React Hook Form | Form management |
+| Zod | Schema validation |
+| Lucide React | Icons |
+| React Icons | Icon library |
+
+## 📂 Project Structure
+
+```text
+Agrikart/
+│
+├── app/                # Application routes and layouts
+├── components/         # Reusable UI components
+├── constants/          # Application constants
+├── data/               # Application data
+├── hooks/              # Custom React hooks
+├── lib/                # Shared libraries and configurations
+├── public/             # Static assets and images
+├── store/              # Zustand state stores
+├── types/              # TypeScript types
+├── utils/              # Utility functions
+│
+├── package.json
+├── next.config.ts
+├── tsconfig.json
+└── README.md
+```
+
+## ⚙️ Getting Started
+
+Follow these steps to run AgriKart locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Kartikey7081/Agrikart.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Agrikart
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 5. Open in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Visit:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+http://localhost:3000
+```
 
-## Learn More
+## 📜 Available Scripts
 
-To learn more about Next.js, take a look at the following resources:
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates a production build |
+| `npm run start` | Starts the production server |
+| `npm run lint` | Runs ESLint |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Development
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To contribute to or modify the project:
 
-## Deploy on Vercel
+1. Clone the repository.
+2. Install the required dependencies.
+3. Create a separate branch for your changes.
+4. Make your changes and test them locally.
+5. Submit a pull request.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎯 Project Goals
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Build a modern agricultural products web experience.
+- Organize agricultural products into accessible categories.
+- Maintain a responsive and user-friendly interface.
+- Use reusable components and scalable frontend architecture.
+- Apply modern React and TypeScript development practices.
+
+## 👨‍💻 Author
+
+**Kartikeya Mishra**
+
+- GitHub: [@Kartikey7081](https://github.com/Kartikey7081)
+
+## 📄 License
+
+No license has currently been specified for this repository. Please add a LICENSE file if you intend to distribute or allow reuse of this project.
