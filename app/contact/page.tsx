@@ -14,7 +14,7 @@ const ContactPage = () => {
       <ContactInfo />
 
       <section className="py-10">
-        <div className="mx-auto grid max-w-7xl gap-8 px-6 lg:grid-cols-2">
+        <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)] gap-8 px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
 
           <ContactForm />
 

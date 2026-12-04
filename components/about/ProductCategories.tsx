@@ -62,13 +62,13 @@ const ProductCategories = () => {
 
         <div className="overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm">
 
-          <div className="grid lg:grid-cols-2">
+          <div className="grid grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
 
             {/* LEFT */}
 
-            <div className="border-r bg-green-100 border-gray-200 p-8">
+            <div className="min-w-0 border-r border-gray-200 bg-green-100 p-4 sm:p-8">
 
-              <h2 className="mb-8 text-center text-3xl font-bold text-black">
+              <h2 className="mb-8 text-center text-2xl font-bold text-black sm:text-3xl">
                 Our Categories
               </h2>
 
@@ -148,13 +148,13 @@ const ProductCategories = () => {
 
 
 
-<div className="p-8">
+<div className="min-w-0 p-4 sm:p-8">
 
   <h2 className="mb-10 text-center text-3xl font-bold text-black">
     How AgriKart Works
   </h2>
 
-  <div className="flex items-start justify-between">
+  <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
 
     {steps.map((step, index) => {
 
@@ -164,7 +164,7 @@ const ProductCategories = () => {
 
         <div
           key={step.title}
-          className="relative flex flex-1 flex-col items-center text-center"
+          className="relative flex min-w-0 flex-col items-center text-center"
         >
 
           {/* Step Number */}

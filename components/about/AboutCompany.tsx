@@ -41,7 +41,7 @@ const AboutCompany = () => {
 
          <div className="flex items-center justify-center lg:col-span-3">
 
-  <div className="relative h-[380px] w-[380px]">
+  <div className="relative aspect-square w-full max-w-[380px]">
 
     <Image
       src="/images/about/farming-line-art.png"

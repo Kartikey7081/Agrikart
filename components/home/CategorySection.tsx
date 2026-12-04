@@ -24,7 +24,7 @@ const CategorySection = () => {
         </div>
 
 
-        <div className="mt-12 grid grid-cols-2 gap-10 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8">
+        <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 md:gap-6 xl:grid-cols-8">
           {categories.map((category) => (
             <CategoryCard
               key={category.id}

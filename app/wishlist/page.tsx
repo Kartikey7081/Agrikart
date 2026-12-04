@@ -21,11 +21,11 @@ const WishlistPage = () => {
 
       <section className="py-12">
 
-        <div className="mx-auto grid max-w-7xl gap-8 px-4 lg:grid-cols-12">
+        <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)] gap-8 px-4 lg:grid-cols-12">
 
           {/* Left */}
 
-          <div className="lg:col-span-9">
+          <div className="min-w-0 lg:col-span-9">
 
             <WishlistTable />
 
@@ -33,7 +33,7 @@ const WishlistPage = () => {
 
           {/* Right */}
 
-          <div className="lg:col-span-3">
+          <div className="min-w-0 lg:col-span-3">
 
             <WishlistSummary />
 

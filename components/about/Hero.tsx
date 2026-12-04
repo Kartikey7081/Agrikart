@@ -6,7 +6,7 @@ const Hero = () => {
   return (
     <section className="relative overflow-hidden">
       {/* Background */}
-      <div className="relative min-h-[700px] w-full">
+      <div className="relative min-h-[520px] w-full sm:min-h-[560px] lg:min-h-[700px]">
         <Image
           src="/images/about/hero-bg.jpg"
           alt="Farm Background"
@@ -19,7 +19,7 @@ const Hero = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-[#0d2f17]/95 via-[#1b4d27]/70 to-transparent" />
 
         {/* Content */}
-        <div className="relative z-10 mx-auto flex min-h-[700px] max-w-7xl items-center justify-between px-6 lg:px-8">
+        <div className="relative z-10 mx-auto flex min-h-[520px] max-w-7xl items-center justify-between px-4 sm:min-h-[560px] sm:px-6 lg:min-h-[700px] lg:px-8">
           {/* Left Content */}
           <div className="max-w-xl text-white">
             <span className="inline-flex rounded-full bg-green-600/25 px-5 py-2 text-sm font-semibold text-green-100 backdrop-blur">

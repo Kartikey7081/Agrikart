@@ -34,7 +34,6 @@ const CustomerReviews = () => {
 
         <div className="px-1 py-3 md:px-0">
           <Swiper
-            className="!overflow-visible"
             modules={[Autoplay]}
             loop={true}
             grabCursor={true}

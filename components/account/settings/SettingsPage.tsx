@@ -11,15 +11,15 @@ export default function SettingsPage() {
   return (
     <section className="bg-gray-50 py-10">
       <Container>
-        <div className="grid gap-8 lg:grid-cols-[280px_1fr]">
+        <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[280px_minmax(0,1fr)]">
           {/* Sidebar */}
           <AccountSidebar />
 
           {/* Main Content */}
-          <div>
+          <div className="min-w-0">
             {/* Header */}
             <div className="mb-8">
-              <h1 className="text-4xl font-bold text-gray-900">
+              <h1 className="text-3xl font-bold text-gray-900 sm:text-4xl">
                 Account Settings
               </h1>
 
